@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Landscape DXF — project cover" width="100%"></p>
+
+# Landscape DXF
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/landscape-dxf-dashboard/) · [Releases](https://github.com/Genocide12/landscape-dxf-dashboard/releases) · [Issues](https://github.com/Genocide12/landscape-dxf-dashboard/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Веб-инструмент обработки DXF, интерактивной карты и экспорта плана в PDF для ландшафтных задач.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Web tool for DXF processing, interactive maps and PDF plan export for landscape workflows.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
