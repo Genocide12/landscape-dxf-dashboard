@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Веб-инструмент обработки DXF, интерактивной карты и экспорта плана в PDF для ландшафтных задач.
+
+**EN.** Web tool for DXF processing, interactive maps and PDF plan export for landscape workflows.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/landscape-dxf-dashboard) · [Открыть / Open](https://genocide12.github.io/landscape-dxf-dashboard/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # Ландшафтная карта из DXF
 
 Веб-дашборд для ландшафтного проектирования: загружает DXF-чертёж участка,
